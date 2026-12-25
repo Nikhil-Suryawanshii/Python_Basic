@@ -1,0 +1,15 @@
+import math
+
+print(math.sqrt(16))
+print(math.pow(2,3))
+print(math.log(10))
+print(math.log10(10))
+print(math.sin(math.pi/2))
+print(math.cos(math.pi/2))
+print(math.tan(math.pi/2))
+print(math.asin(1))
+print(math.acos(1))
+print(math.atan(1))
+print(math.atan2(1,1))
+print(math.atan2(1,1))
+print(math.factorial(5))
