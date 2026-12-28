@@ -1,149 +1,163 @@
-# # def display_student_info(name, age, course):
+# def my_name():
+#     print('Nikhil Suryawanshi')
+
+
+# my_name()
+
+
+# Function with parameter
+
+# def greet(name, age):
+#     print(f"{name} is {age}")
+
+
+# greet("Nikhil",29)
+
+
+
+# Function with parameter
+
+# def greet(name, age, department):
+#     print(f" Name : {name}")
+#     print(f" Age : {age}")
+#     print(f" Department : {department}")
+
+# greet("Nikhil",29,"IT")
+
+# print("*******************************")
+
+# greet("Chitra",32,"Php")
+
+
+# KeyWords Arguments
+
+# def student_details(name, age, department):
+#     print(f" Name : {name}")
+#     print(f" Age : {age}")
+#     print(f" Department : {department}")
+
+# student_details(
+#     department ="Php",
+#     name = "Nikhil",
+#     age = 29
+# )
+
+
+
+# Default Argument
+
+# def employee_details(name, department ="IT"):
+#     print(f"name: {name}")
+#     print(f"name: {department}")
+
+
+# employee_details("Nikhil")
+# employee_details("Nikhil", "Php")
+
+
+
+# *args
+
+# def stud_marks(*marks):
+#       print(marks)
+
+# stud_marks(1,2,3,4,5,6,7,8,9) 
+
+
+# def stud_marks(*marks):
+
+#     for mr in marks:
+#         print(mr)
+
+# stud_marks(1,2,3,4) 
+
+
+# def employee_details(name, *marks):
+#     print("name",name)
+#     print("marks",marks)
+#     print("marks sum",sum(marks))
+
+# employee_details("Nikhi",1,2,3,4)
+
+
+# **kwargs
+
+# def  keywords_args(**kwargs):
+#     for key, value in kwargs.items():
+#             print(key, ":", value)
+
+# keywords_args(
+#     name = "Nikhil",
+#     age = 29,
+#     department = "IT"
+# )
+
+
+# return value
+
+# def addition(a,b):
+#     result = a + b
+#     return result
+
+# total = addition(12,12)
+
+# print(total)
+
+# def outer_function():
+
+#     name = "nikhil"
+#     salary = 5000
     
-# #      print(f"This is my name: {name} , This is my age: {age}, my current course: {course} ")
+#     def inner_function():
+#         print(f"name:{name}")
+#         print(f"salary:{salary}")
+
+#     inner_function()
+
+# outer_function()
+
+# addition = lambda a,b : a + b
+
+# print(addition(10,20))      
 
 
-# # display_student_info("nikhil",29,"Python")
+# square = lambda  number :  number * number
+# print(square(5))
 
 
-
-# # def subjects(sub1, sub2, sub3):
-
-      
-# #       print("This is my subjects: {sub1}, {sub2}, {sub3} ")
-      
-
-# #       total = sub1 + sub2 + sub3
-
-# #       print(f"This is my total: {total} ")
-
-# #       average = total / 3
-
-# #       print(f"This is my average: {average} ")
-
-# #       if average > 50:
-# #         print("You are passed")
-# #       else:
-# #         print("You are failed")
+# check_number = lambda number : "even" if number % 2 == 0 else "odd"
+# print(check_number(10))
+# print(check_number(7))
 
 
-# # subjects(50, 60, 70)
+# map function
+
+# def squares(number):
+#     return number * number
+
+# numbers = [1,2,3,4,5]
+
+# result = map(squares, numbers)
+
+# print(list(result))
 
 
-# # def largest_number(num1):
-# #     if num1 > 80:
-# #         print(f"{num1} Is larger than 80")
-# #     elif num1 > 60:
-# #         print("Is larger than 60")
-# #     else:
-# #         print("Is not larger than 60")
+# filter 
 
-# # largest_number(90)
+# numbers = [1,2,3,4,5,6,7,8]
 
+# result = filter(lambda number: number % 2 == 0 , numbers)
 
-
-
-# def find_smallest(num1, num2, num3):
-
-#    if num1 <= num2 and num1 >= num3:
-#       print(f"{num1} This is a small number")
-
-#    elif num2 <= num1 and num2 >= num3:
-
-#        print(f"{num2} This is a small number")
-
-#     else:
-#       print(f"{num3 }This is a small number")
-
-
-# find_smallest(20, 10, 30)
+# print(list(result))
 
 
 
+# reduce
 
-# def salary_details(salary):
-   
-#   if salary > 30000:
-#      print("Good Salary")
-#   else:
-#      print("Not Good Salary")
+from functools import reduce
 
-# salary_details(40000)
+numbers = [1,2,3,4,5,6,7,8]
 
-# class StudentDetails:
- 
-#   def student_details(self, name, age, course):
-  
-#     if age >= 18:
-#       print("Your are eligible these belowing your details")
-#       print(f" My name is {name}")
-#       print(f" My age is {age}")
-#       print(f" My course is {course}")
+result = reduce(lambda a, b : a + b , numbers)
 
-#     else:
-#       print("Your not eligible")
-
-# student = StudentDetails()
-# student.student_details("Nikhil",29,"IT")
-
-
-
-# def student_details(name, subject, marks):
-
-#   if marks >= 70:
-#      print(f"{name} passed Python with {marks}")
-#   else:
-#      print(f"{name} your not passed")
-
-# student_details("Nikhil", "Python", 75)
-
-
-
-# def student_details(name, age, subject):
-    
-#   if age >= 18 and subject >= 70:
-#      print(f"{name} your eligible")
-#   else:
-#      print(f"{name} your not eligible for this course")
-
-# student_details("Nikhil", 29, 73)
-
-
-
-# def calculate_student_result(name, subject, marks):
-  
-#   if marks >= 90:
-#       result = "Excellent"
-#   elif marks >= 70:
-#       result = "Very Good"
-#   elif marks >= 40:
-#       result = "Passed"
-#   else:
-#       result = "Failed"
-
-#   print("--------------------------------") 
-#   print(f"Student Name: {name}")
-#   print(f"Subject: {subject}")
-#   print(f"Marks: {marks}")
-#   print(f"Result: {result}")
-#   print("--------------------------------")
-    
-# calculate_student_result("Nikhil", "Python", 75)
-
-
-
-def display_student_result(product, price, quantity):
-
-  total_price = price * quantity
-  print("--------------------------------------")
-  print(f"Product : {product}")
-  print(f"Price : {price}")
-  print(f"Quantity : {quantity}")
-  print(f"totalPrice : {total_price}")
-  print("--------------------------------------")
-
-
-display_student_result("Apple",5000,2)
-display_student_result("Dell",3000,3)
-display_student_result("Hp",4000,4)
-display_student_result("Asus",8000,5)
+print("result", result)
