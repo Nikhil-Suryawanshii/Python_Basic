@@ -1,0 +1,6 @@
+Employee Name: Nikhil
+Employee Age: 29
+Employee Department: IT
+Employee Salary: 50000
+
+
